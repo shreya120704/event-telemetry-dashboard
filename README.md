@@ -1,12 +1,12 @@
 # Event Telemetry Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 
 A real-time event monitoring dashboard built using Streamlit that simulates and visualizes telemetry data such as crowd count, temperature, and noise levels across different venue zones. This project showcases foundational skills in operations analytics, UI design, and rapid prototyping.
 
----
 
-## 🎯 Key Features
+
+##  Key Features
 
 - **Simulated Real-Time Data Generation**: Live feed of randomized data for:
   - Crowd Count
@@ -23,9 +23,9 @@ A real-time event monitoring dashboard built using Streamlit that simulates and 
   - Custom alerts triggered on parameter thresholds
   - Clean, scrollable alert log displayed in dashboard
 
----
 
-## 🧰 Tech Stack
+
+##  Tech Stack
 
 - **Language**: Python 3.13
 - **Libraries**:
@@ -33,9 +33,9 @@ A real-time event monitoring dashboard built using Streamlit that simulates and 
   - `pandas` – Data handling and summaries
   - `numpy` – Randomized simulation of data
 
----
 
-## 🗂️ Project Structure
+
+##  Project Structure
 
 ```
 EventTelemetryProject/
@@ -44,9 +44,9 @@ EventTelemetryProject/
 └── README.md              # Project documentation
 ```
 
----
 
-## 🚀 How to Run
+
+##  How to Run
 
 1. Open terminal or command prompt
 2. Navigate to the folder:
@@ -58,15 +58,15 @@ EventTelemetryProject/
    streamlit run event_dashboard.py
    ```
 
----
 
-## 🧠 Use Case Insight
+
+##  Use Case Insight
 
 Live event operations often rely on environmental and crowd telemetry to manage logistics and safety. This project emulates how operators monitor these metrics, adjust parameters, and trigger alerts in real time, much like control rooms in sports venues, concerts, or public gatherings.
 
----
 
-## ✅ Outcome
+
+##  Outcome
 
 This project serves as a micro-portfolio piece demonstrating your ability to:
 
